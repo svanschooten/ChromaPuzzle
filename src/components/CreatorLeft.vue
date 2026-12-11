@@ -139,8 +139,7 @@ function setChannelCuts(channel, cuts) {
           v-model.number="creator.plateCount"
         />
         <div class="scale">
-          <span>{{ MIN_PLATES }}</span
-          ><span>{{ MAX_PLATES }}</span>
+          <span>{{ MIN_PLATES }}</span><span>{{ MAX_PLATES }}</span>
         </div>
       </div>
 
@@ -210,8 +209,7 @@ function setChannelCuts(channel, cuts) {
             @input="creator.cells = { ...creator.cells, [axis]: Number($event.target.value) }"
           />
           <div class="scale">
-            <span>{{ CELL_AXIS_COPY[axis].hint }}</span
-            ><span>1 = off</span>
+            <span>{{ CELL_AXIS_COPY[axis].hint }}</span><span>1 = off</span>
           </div>
         </div>
         <label class="checkrow">
