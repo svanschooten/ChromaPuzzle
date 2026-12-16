@@ -37,9 +37,9 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
-    "playwright": "^1.65.2",
+    "playwright": "^1.66.0",
     "prettier": "^3.10.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vite-plugin-singlefile": "^2.3.4"
   },
   "engines": {
